@@ -25,10 +25,11 @@ h1 {
     align-items: center;
     font-family: 'Courier New', Courier, monospace;
     font-weight: 1000;
-    position: absolute;
-    left: 45%;
-    top: 80%;
     border-radius: 20px;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .about_button {
@@ -39,10 +40,11 @@ h1 {
     position: absolute;
     left: 30px;
     top: 50%;
+    transform: translateY(-50%);
     border-radius: 20px;
 }
 
-.github {
+.github_button {
     font-size:50px;
     color:cornflowerblue;
     font-family: 'Courier New', Courier, monospace;
@@ -50,5 +52,65 @@ h1 {
     position: absolute;
     right: 30px;
     top: 50%;
+    transform: translateY(-50%);
     border-radius: 20px;
+}
+
+.game_button_container {
+        display: flex;
+        justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background-image: url("BAJ-Games\ Mobile\ Background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+    h1 {
+        color:cornflowerblue;
+        text-align:center;
+        font-size:30px;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 1000;
+    }
+    .games_button {
+        font-size:30px;
+        color:cornflowerblue;
+        align-items: center;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 1000;
+        border-radius: 20px;
+    }
+    .game_button_container {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        top: 20%;
+    }
+    .about_button {
+        font-size:30px;
+        color:cornflowerblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 1000;
+        position: absolute;
+        left: 30px;
+        top: 70%;
+        transform: translateY(-70%);
+        border-radius: 20px;
+    }
+
+    .github_button {
+        font-size:30px;
+        color:cornflowerblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 1000;
+        position: absolute;
+        right: 30px;
+        top: 70%;
+        transform: translateY(-70%);
+        border-radius: 20px;
+    }
 }
